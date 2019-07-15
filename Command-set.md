@@ -1,13 +1,3 @@
-Overview
-===
-
-Important Notes
----
-* The tape and the queue cannot hold the values 256 or -1. The string cannot be `"256"` or `"-1"`
-* Character printing uses the NullScript [[code page]].
-* When moving the cell pointer would put it below cell 0 or above cell 255 (on zero-based indexing), the cell pointer wraps around to the other side of the tape
-* When getting a value from an empty queue, take input instead.
-
 Tape Commands
 ---
 
@@ -17,7 +7,7 @@ Tape Commands
 |`[`|Decrements the current cell|
 |`;`|Square the current cell|
 |`.`|Print the current cell as a number|
-|`,`|Print the current cell as a character|
+|`,`|Print the current cell as a [[character\|code page]]
 |`~`|Set the current cell to 0|
 |`&`|Get an integer from input|
 |`^`|Get a character from input|
