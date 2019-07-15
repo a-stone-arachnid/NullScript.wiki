@@ -1,3 +1,5 @@
-[[Quick reference]]
-[[Code page]]
-[[Command set]]
+**Navigation:**
+
+- [[Quick reference]]
+- [[Code page]]
+- [[Command set]]
