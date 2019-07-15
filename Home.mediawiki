@@ -1,0 +1,4 @@
+Welcome to the NullScript wiki!
+
+* [[Commands]]
+* [[Character set]]
