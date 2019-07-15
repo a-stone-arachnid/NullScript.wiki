@@ -51,3 +51,10 @@ The memory can hold one string, `str`. Its maximum length is 2048 characters.
 |`` ` ``|`a`|Put the current cell into the `a`th position of `str`|
 |`…`|-|Push the length of `str`|
 
+List Commands
+---
+
+|Command|Parameters|Description|
+|:---:|:---:|---|
+|`ø`|-|Push an empty list|
+|`Ω`|`a, b`|Push a list of length `b` containing `a`|
