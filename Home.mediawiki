@@ -1,4 +1,5 @@
 Welcome to the NullScript wiki!
 
-* [[Commands]]
-* [[Character set]]
+* [[Quick reference]]
+* [[Command set]]
+* [[Code page]]
